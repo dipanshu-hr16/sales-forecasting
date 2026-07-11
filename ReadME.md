@@ -61,11 +61,17 @@ sales data.
 ## Project Structure
 
 SalesForecasting_Dipanshu/
+
 ├── analysis.ipynb       # Complete Jupyter Notebook (8 tasks)
+
 ├── train.csv            # Superstore Sales dataset
+
 ├── app.py               # Streamlit dashboard
+
 ├── requirements.txt     # Python dependencies
+
 ├── summary.pdf          # Executive business report
+
 └── charts/              # All visualization PNGs
 
 ## Tools Used
