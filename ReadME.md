@@ -54,7 +54,7 @@ sales data.
 ---
 
 ## Live Dashboard
-🔗 [Streamlit App](https://your-app-link-here.streamlit.app) ← update after deployment
+🔗 [Streamlit App](https://sales-forecasting77.streamlit.app) ← update after deployment
 
 ---
 
